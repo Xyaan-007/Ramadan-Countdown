@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ramadan Countdown</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Accessibility -->
+  <meta name="theme-color" content="#0f2a1d" />
+</head>
+
+<body>
+  <!-- Loading Screen -->
+  <div id="loader" aria-hidden="true">
+    <div class="crescent"></div>
+  </div>
+
+  <main id="app" class="hidden">
+
+    <!-- Header -->
+    <header>
+      <h1>Ramadan</h1>
+      <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+    </header>
+
+    <!-- Countdown -->
+    <section id="countdown" aria-live="polite">
+      <div class="time-box"><span id="days">00</span><label>Days</label></div>
+      <div class="time-box"><span id="hours">00</span><label>Hours</label></div>
+      <div class="time-box"><span id="minutes">00</span><label>Minutes</label></div>
+      <div class="time-box"><span id="seconds">00</span><label>Seconds</label></div>
+    </section>
+
+    <!-- Prayer Times -->
+    <section id="prayers">
+      <h2>Prayer Times</h2>
+      <ul id="prayerList"></ul>
+      <p id="nextPrayer"></p>
+    </section>
+
+    <!-- Daily Companion -->
+    <section id="daily">
+      <blockquote id="dua"></blockquote>
+      <p id="ayah"></p>
+      <small id="hadith"></small>
+    </section>
+
+    <!-- Progress -->
+    <section id="progress">
+      <progress id="ramadanProgress" max="30"></progress>
+    </section>
+
+    <!-- Qibla -->
+    <section id="qibla">
+      <div id="compass"></div>
+      <p>Qibla Direction</p>
+    </section>
+
+    <footer>
+      <p>“Indeed, with hardship comes ease.” — Qur’an 94:6</p>
+    </footer>
+
+  </main>
+
+  <!-- Scripts -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
